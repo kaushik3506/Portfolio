@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaushik | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+
+<style>
+
+/* RESET */
+*{margin:0;padding:0;box-sizing:border-box;}
+
+:root{
+--bg:#f0fafa;
+--dark:#0d1f1f;
+--accent:#00c9a7;
+--accent2:#ff6b6b;
+--muted:#5a7070;
+--white:#ffffff;
+--radius:14px;
+--shadow:0 4px 24px rgba(0,180,150,0.08);
+}
+
+body{
+font-family:'DM Sans',sans-serif;
+color:var(--dark);
+}
+
+/* NAVBAR */
+.navbar{
+background:#0d1f1f;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+color:white;
+}
+
+.logo{
+font-family:'Syne';
+color:var(--accent);
+}
+
+.nav-links{
+display:flex;
+gap:25px;
+}
+
+.nav-links a{
+color:#ccc;
+text-decoration:none;
+font-size:14px;
+}
+
+.nav-links a:hover{color:white;}
+
+/* HERO */
+.hero{
+background:var(--bg);
+padding:80px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h1{
+font-family:'Syne';
+font-size:50px;
+}
+
+.hero-text span{color:var(--accent);}
+
+.hero-text p{
+margin:15px 0;
+color:var(--muted);
+}
+
+.buttons a{
+display:inline-block;
+margin-right:10px;
+padding:8px 18px;
+border-radius:8px;
+text-decoration:none;
+font-size:14px;
+}
+
+.primary{
+background:var(--accent);
+color:white;
+}
+
+.secondary{
+border:1px solid #ccc;
+color:var(--dark);
+}
+
+/* SECTIONS */
+.section{
+padding:70px 50px;
+}
+
+.section h2{
+font-family:'Syne';
+margin-bottom:10px;
+}
+
+.line{
+width:50px;
+height:4px;
+background:var(--accent);
+margin-bottom:30px;
+}
+
+/* WORK */
+.card{
+background:white;
+padding:20px;
+margin-bottom:15px;
+border-radius:var(--radius);
+box-shadow:var(--shadow);
+}
+
+.card span{
+font-size:12px;
+color:var(--accent);
+}
+
+/* SKILLS */
+.skills{
+background:var(--bg);
+}
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.skill-box{
+background:white;
+padding:20px;
+border-radius:var(--radius);
+box-shadow:var(--shadow);
+}
+
+.skill-box h4{
+margin-bottom:10px;
+}
+
+.tags{
+display:flex;
+flex-wrap:wrap;
+gap:8px;
+}
+
+.tag{
+background:#d8f5ef;
+padding:5px 12px;
+border-radius:20px;
+font-size:12px;
+color:var(--accent);
+}
+
+/* EDUCATION */
+.edu{
+background:white;
+}
+
+.edu-item{
+margin-bottom:20px;
+}
+
+.edu-item h3{
+font-size:16px;
+}
+
+.edu-item span{
+font-size:13px;
+color:var(--accent);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.hero{
+flex-direction:column;
+text-align:center;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+<h2 class="logo">Kaushik</h2>
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#">Education</a>
+<a href="#">Skills</a>
+<a href="#">Contact</a>
+</div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+<div class="hero-text">
+<h1>Hi, I'm <span>Kaushik</span></h1>
+<p>Electrical and Electronics Engineering fresher skilled in AutoCAD, MATLAB, PLC Programming, and power systems.</p>
+
+<div class="buttons">
+<a href="#" class="primary">LinkedIn</a>
+<a href="#" class="secondary">GitHub</a>
+<a href="#" class="secondary">Mail</a>
+</div>
+</div>
+</div>
+
+<!-- WORK -->
+<div class="section">
+<h2>Work Experience</h2>
+<div class="line"></div>
+
+<div class="card">
+<h3>Company Name</h3>
+<span>Intern</span>
+<p>Worked on electrical circuits and project design.</p>
+</div>
+
+<div class="card">
+<h3>Company Name</h3>
+<span>Intern</span>
+<p>Worked on automation and PLC programming.</p>
+</div>
+
+</div>
+
+<!-- SKILLS -->
+<div class="section skills">
+<h2>Skills</h2>
+<div class="line"></div>
+
+<div class="skills-grid">
+
+<div class="skill-box">
+<h4>Technical</h4>
+<div class="tags">
+<span class="tag">AutoCAD</span>
+<span class="tag">MATLAB</span>
+<span class="tag">PLC</span>
+<span class="tag">Circuit Design</span>
+</div>
+</div>
+
+<div class="skill-box">
+<h4>Software</h4>
+<div class="tags">
+<span class="tag">MS Office</span>
+<span class="tag">Figma</span>
+<span class="tag">GitHub</span>
+</div>
+</div>
+
+<div class="skill-box">
+<h4>Soft Skills</h4>
+<div class="tags">
+<span class="tag">Leadership</span>
+<span class="tag">Communication</span>
+<span class="tag">Problem Solving</span>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- EDUCATION -->
+<div class="section edu">
+<h2>Education</h2>
+<div class="line"></div>
+
+<div class="edu-item">
+<h3>BE Electrical & Electronics Engineering</h3>
+<span>2020 - 2024</span>
+<p>Jerusalem College of Engineering - CGPA 8.5</p>
+</div>
+
+<div class="edu-item">
+<h3>Higher Secondary</h3>
+<span>2018 - 2020</span>
+<p>Science Stream</p>
+</div>
+
+</div>
+
+</body>
+                            </html>
